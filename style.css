@@ -47,6 +47,7 @@ main {
     border-radius: 12px;
     background: #edf5ff;
     width: fit-content;
+    min-width: 300px;
     max-width: min(100%, calc((var(--cols) * var(--card-w)) + ((var(--cols) - 1) * var(--gap)) + (2 * var(--pad))));
 }
 
