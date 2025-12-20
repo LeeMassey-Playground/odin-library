@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Odin Library</title>
+</head>
+
+<body>
+
+    <main>
+
+        <header>
+            <h1>Lee's Library</h1>
+        </header>
+
+        <section class="add-book">
+
+            <button type="button" class="btn add-book-btn">Add Book</button>
+
+            <dialog class="add-book-form-dialog">
+                <div class="dialog-surface">
+
+                    <form class="add-book-form">
+
+                        <span><label for="title">Title:</label><input type="text" name="title" id="title"
+                                required></span>
+                        <span><label for="author">Author:</label><input type="text" name="author" id="author"
+                                required></span>
+                        <span><label for="pages">Pages:</label><input type="text" name="pages" id="pages"
+                                required></span>
+
+                        <div class="radio-btns">
+                            <label for="status">Read?</label>
+                            <input type="radio" name="status" id="read" value="Read" required>Read
+                            <input type="radio" name="status" id="unread" value="Unread" required>Unread
+                        </div>
+
+                        <p class="form-error-message"></p>
+
+                        <footer>
+                            <div class="btn-container">
+                                <button type="button" class="btn cancel-btn">Cancel</button>
+                                <button type="submit" class="btn">Add Book</button>
+                            </div>
+                        </footer>
+
+                    </form>
+                </div>
+            </dialog>
+
+        </section>
+
+        <section class="display-books">
+            <!-- <div class="card">No books to display...</div> -->
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

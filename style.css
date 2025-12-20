@@ -1,0 +1,171 @@
+:root {
+    --shadow: 2px 4px 5px rgba(0, 0, 0, 0.15);
+    --gap: 20px;
+    --cols: 5;
+    --card-w: 245px;
+    --pad: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #002654;
+}
+
+button,
+.card,
+.display-books,
+.add-book-form-dialog {
+    box-shadow: var(--shadow);
+}
+
+main {
+    width: min(100%, 1400px);
+    margin: 0 auto;
+    padding: var(--pad);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap);
+}
+
+.add-book {
+    display: flex;
+    justify-content: center;
+}
+
+.display-books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gap);
+    padding: var(--pad);
+    border-radius: 12px;
+    background: #edf5ff;
+    width: fit-content;
+    max-width: min(100%, calc((var(--cols) * var(--card-w)) + ((var(--cols) - 1) * var(--gap)) + (2 * var(--pad))));
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--pad);
+    background: #d1e6ff;
+    color: #002654;
+    border-radius: 12px;
+    overflow: auto;
+    flex: 0 0 var(--card-w);
+}
+
+.add-book-form-dialog {
+    padding: 0;
+    font-size: 1.25rem;
+    border: 2px solid #00005a;
+    border-radius: 12px;
+}
+
+.add-book-form-dialog::backdrop {
+    background: rgba(0, 0, 10, 0.8);
+}
+
+.dialog-surface {
+    padding: 50px;
+}
+
+.add-book-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+
+.add-book-form>span {
+    display: flex;
+    justify-content: end;
+    gap: 12px;
+}
+
+
+
+.add-book-form input {
+    height: 1.75rem;
+    border-radius: 4px;
+    border: 1px solid lightgray;
+}
+
+.form-error-message {
+    padding: 0;
+    margin: 0;
+    color: #c54545;
+}
+
+.radio-btns {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 120ms ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.edit-btn {
+    background: #7dff7d;
+    color: #004a00
+}
+
+.delete-btn {
+    background: #ff7d7d;
+    color: #610000;
+}
+
+.add-book-btn {
+    background: #00306b;
+    color: ivory;
+}
+
+@media (max-width: 1120px) {
+    :root {
+        --cols: 4;
+    }
+}
+
+@media (max-width: 840px) {
+    :root {
+        --cols: 3;
+    }
+}
+
+@media (max-width: 560px) {
+    :root {
+        --cols: 2;
+    }
+}
+
+@media (max-width: 280px) {
+    :root {
+        --cols: 1;
+    }
+}
