@@ -7,7 +7,7 @@ This project allows users to add books to a personal library, toggle their read 
 ---
 
 ## 🔗 Live Preview
-👉 ** https://leemassey-playground.github.io/odin-library/
+👉 https://leemassey-playground.github.io/odin-library/
 
 ---
 
